@@ -1,0 +1,926 @@
+spot_name,district,amenity_name,amenity_type,lat,lon
+Sri Gnana Saraswathi Temple,Nirmal,"TG TSTDC Haritha Hotel & Restaurant, Basara",restaurant,18.87752,77.95421
+Sri Gnana Saraswathi Temple,Nirmal,Basara Temple Annadanam Complex,restaurant,18.87884,77.95583
+Sri Gnana Saraswathi Temple,Nirmal,Sri Sai Ram Tiffin & Mess Center,restaurant,18.8792,77.9546
+Sri Gnana Saraswathi Temple,Nirmal,"State Bank of India (SBI) ATM, Basara",atm,18.87621,77.95389
+Sri Gnana Saraswathi Temple,Nirmal,"Telangana Grameena Bank ATM, Basara",atm,18.8771,77.9529
+Sri Gnana Saraswathi Temple,Nirmal,"Government Primary Health Centre, Basara",hospital,18.87951,77.9521
+Vyasa Maharshi Cave,Nirmal,"TG TSTDC Haritha Hotel & Restaurant, Basara",restaurant,18.87752,77.95421
+Vyasa Maharshi Cave,Nirmal,Basara Temple Annadanam Complex,restaurant,18.87884,77.95583
+Vyasa Maharshi Cave,Nirmal,Sri Sai Ram Tiffin & Mess Center,restaurant,18.8792,77.9546
+Vyasa Maharshi Cave,Nirmal,"State Bank of India (SBI) ATM, Basara",atm,18.87621,77.95389
+Vyasa Maharshi Cave,Nirmal,"Telangana Grameena Bank ATM, Basara",atm,18.8771,77.9529
+Vyasa Maharshi Cave,Nirmal,"Government Primary Health Centre, Basara",hospital,18.87951,77.9521
+Godavari River & Bathing Ghat,Nirmal,"TG TSTDC Haritha Hotel & Restaurant, Basara",restaurant,18.87752,77.95421
+Godavari River & Bathing Ghat,Nirmal,Basara Temple Annadanam Complex,restaurant,18.87884,77.95583
+Godavari River & Bathing Ghat,Nirmal,Sri Sai Ram Tiffin & Mess Center,restaurant,18.8792,77.9546
+Godavari River & Bathing Ghat,Nirmal,"State Bank of India (SBI) ATM, Basara",atm,18.87621,77.95389
+Godavari River & Bathing Ghat,Nirmal,"Telangana Grameena Bank ATM, Basara",atm,18.8771,77.9529
+Godavari River & Bathing Ghat,Nirmal,"Government Primary Health Centre, Basara",hospital,18.87951,77.9521
+Lord Shiva Temple,Nirmal,"TG TSTDC Haritha Hotel & Restaurant, Basara",restaurant,18.87752,77.95421
+Lord Shiva Temple,Nirmal,Basara Temple Annadanam Complex,restaurant,18.87884,77.95583
+Lord Shiva Temple,Nirmal,Sri Sai Ram Tiffin & Mess Center,restaurant,18.8792,77.9546
+Lord Shiva Temple,Nirmal,"State Bank of India (SBI) ATM, Basara",atm,18.87621,77.95389
+Lord Shiva Temple,Nirmal,"Telangana Grameena Bank ATM, Basara",atm,18.8771,77.9529
+Lord Shiva Temple,Nirmal,"Government Primary Health Centre, Basara",hospital,18.87951,77.9521
+Ashok Sagar / Jankampet Lake,Nizamabad,Hotel Nikhil Sai International,restaurant,18.6724,78.0981
+Ashok Sagar / Jankampet Lake,Nizamabad,Venkateswara Grand Restaurant,restaurant,18.6751,78.0932
+Ashok Sagar / Jankampet Lake,Nizamabad,State Bank of India ATM Nizamabad,atm,18.6715,78.0964
+Ashok Sagar / Jankampet Lake,Nizamabad,Government General Hospital Nizamabad,hospital,18.6782,78.1015
+Ashok Sagar / Jankampet Lake,Nizamabad,Pragathi Hospital Nizamabad,hospital,18.6738,78.0945
+Sri Laxmi Narshima Swamy Temple - Jankampet,Nizamabad,Hotel Nikhil Sai International,restaurant,18.6724,78.0981
+Sri Laxmi Narshima Swamy Temple - Jankampet,Nizamabad,Venkateswara Grand Restaurant,restaurant,18.6751,78.0932
+Sri Laxmi Narshima Swamy Temple - Jankampet,Nizamabad,State Bank of India ATM Nizamabad,atm,18.6715,78.0964
+Sri Laxmi Narshima Swamy Temple - Jankampet,Nizamabad,Government General Hospital Nizamabad,hospital,18.6782,78.1015
+Sri Laxmi Narshima Swamy Temple - Jankampet,Nizamabad,Pragathi Hospital Nizamabad,hospital,18.6738,78.0945
+Ali Sagar Dam,Nizamabad,Hotel Nikhil Sai International,restaurant,18.6724,78.0981
+Ali Sagar Dam,Nizamabad,Venkateswara Grand Restaurant,restaurant,18.6751,78.0932
+Ali Sagar Dam,Nizamabad,State Bank of India ATM Nizamabad,atm,18.6715,78.0964
+Ali Sagar Dam,Nizamabad,Government General Hospital Nizamabad,hospital,18.6782,78.1015
+Ali Sagar Dam,Nizamabad,Pragathi Hospital Nizamabad,hospital,18.6738,78.0945
+Sri Sita Rama Temple,Bhadradri Kothagudem,"Sri Venkateswara Hotel & Dining, Bhadrachalam",restaurant,17.6689,80.8875
+Sri Sita Rama Temple,Bhadradri Kothagudem,Deccan Spice Restaurant,restaurant,17.6712,80.8891
+Sri Sita Rama Temple,Bhadradri Kothagudem,SBI ATM Bhadrachalam Main Road,atm,17.6675,80.8862
+Sri Sita Rama Temple,Bhadradri Kothagudem,Government Area Hospital Bhadrachalam,hospital,17.6728,80.891
+Godavari Ghat,Bhadradri Kothagudem,"Sri Venkateswara Hotel & Dining, Bhadrachalam",restaurant,17.6689,80.8875
+Godavari Ghat,Bhadradri Kothagudem,Deccan Spice Restaurant,restaurant,17.6712,80.8891
+Godavari Ghat,Bhadradri Kothagudem,SBI ATM Bhadrachalam Main Road,atm,17.6675,80.8862
+Godavari Ghat,Bhadradri Kothagudem,Government Area Hospital Bhadrachalam,hospital,17.6728,80.891
+Bogatha Waterfall,Mulugu,"TSTDC Haritha Tourism Restaurant, Bogatha",restaurant,18.4815,80.5021
+Thousand Pillar Temple,Hanumakonda,TSTDC Haritha Kakatiya Hotel,restaurant,18.00512,79.57421
+Thousand Pillar Temple,Hanumakonda,Mourya Hotel & Dining,restaurant,17.9985,79.5692
+Thousand Pillar Temple,Hanumakonda,Sri Kanya Comfort Restaurant,restaurant,18.0089,79.5781
+Thousand Pillar Temple,Hanumakonda,State Bank of India ATM Subhedari,atm,18.00411,79.5731
+Thousand Pillar Temple,Hanumakonda,Telangana Grameena Bank ATM,atm,17.9991,79.5684
+Thousand Pillar Temple,Hanumakonda,Rohini Super Speciality Hospital,hospital,18.0075,79.5762
+Thousand Pillar Temple,Hanumakonda,MGM Government Hospital,hospital,17.9812,79.6015
+Bhadra Kali Temple,Hanumakonda,TSTDC Haritha Kakatiya Hotel,restaurant,18.00512,79.57421
+Bhadra Kali Temple,Hanumakonda,Mourya Hotel & Dining,restaurant,17.9985,79.5692
+Bhadra Kali Temple,Hanumakonda,Sri Kanya Comfort Restaurant,restaurant,18.0089,79.5781
+Bhadra Kali Temple,Hanumakonda,State Bank of India ATM Subhedari,atm,18.00411,79.5731
+Bhadra Kali Temple,Hanumakonda,Telangana Grameena Bank ATM,atm,17.9991,79.5684
+Bhadra Kali Temple,Hanumakonda,Rohini Super Speciality Hospital,hospital,18.0075,79.5762
+Bhadra Kali Temple,Hanumakonda,MGM Government Hospital,hospital,17.9812,79.6015
+Jain Temple - Kolanupaka,Yadadri Bhuvanagiri,TSTDC Haritha Hotel Yadadri,restaurant,17.58485,78.94558
+Jain Temple - Kolanupaka,Yadadri Bhuvanagiri,Sri Shyam Biryani Point,restaurant,17.5841,78.9449
+Jain Temple - Kolanupaka,Yadadri Bhuvanagiri,State Bank of India ATM Yadagirigutta,atm,17.5831,78.9432
+Ramappa Temple,Mulugu,"Haritha Kakatiya Resort & Restaurant, Palampet",restaurant,18.2565,79.943
+Ramappa Temple,Mulugu,Ramappa Temple Canteen,restaurant,18.2575,79.944
+Ramappa Temple,Mulugu,State Bank of India ATM Mulugu,atm,18.1923,79.9412
+Siddeswara Temple,Hanumakonda,TSTDC Haritha Kakatiya Hotel,restaurant,18.00512,79.57421
+Siddeswara Temple,Hanumakonda,Mourya Hotel & Dining,restaurant,17.9985,79.5692
+Siddeswara Temple,Hanumakonda,Sri Kanya Comfort Restaurant,restaurant,18.0089,79.5781
+Siddeswara Temple,Hanumakonda,State Bank of India ATM Subhedari,atm,18.00411,79.5731
+Siddeswara Temple,Hanumakonda,Telangana Grameena Bank ATM,atm,17.9991,79.5684
+Siddeswara Temple,Hanumakonda,Rohini Super Speciality Hospital,hospital,18.0075,79.5762
+Siddeswara Temple,Hanumakonda,MGM Government Hospital,hospital,17.9812,79.6015
+Sri Veeranarayana Temple,Yadadri Bhuvanagiri,TSTDC Haritha Hotel Yadadri,restaurant,17.58485,78.94558
+Sri Veeranarayana Temple,Yadadri Bhuvanagiri,Sri Shyam Biryani Point,restaurant,17.5841,78.9449
+Sri Veeranarayana Temple,Yadadri Bhuvanagiri,State Bank of India ATM Yadagirigutta,atm,17.5831,78.9432
+Musical Garden & Planeterium,Hanumakonda,TSTDC Haritha Kakatiya Hotel,restaurant,18.00512,79.57421
+Musical Garden & Planeterium,Hanumakonda,Mourya Hotel & Dining,restaurant,17.9985,79.5692
+Musical Garden & Planeterium,Hanumakonda,Sri Kanya Comfort Restaurant,restaurant,18.0089,79.5781
+Musical Garden & Planeterium,Hanumakonda,State Bank of India ATM Subhedari,atm,18.00411,79.5731
+Musical Garden & Planeterium,Hanumakonda,Telangana Grameena Bank ATM,atm,17.9991,79.5684
+Musical Garden & Planeterium,Hanumakonda,Rohini Super Speciality Hospital,hospital,18.0075,79.5762
+Musical Garden & Planeterium,Hanumakonda,MGM Government Hospital,hospital,17.9812,79.6015
+Mallikarjuna Swamy Temple - Inavolu,Hanumakonda,TSTDC Haritha Kakatiya Hotel,restaurant,18.00512,79.57421
+Mallikarjuna Swamy Temple - Inavolu,Hanumakonda,Mourya Hotel & Dining,restaurant,17.9985,79.5692
+Mallikarjuna Swamy Temple - Inavolu,Hanumakonda,Sri Kanya Comfort Restaurant,restaurant,18.0089,79.5781
+Mallikarjuna Swamy Temple - Inavolu,Hanumakonda,State Bank of India ATM Subhedari,atm,18.00411,79.5731
+Mallikarjuna Swamy Temple - Inavolu,Hanumakonda,Telangana Grameena Bank ATM,atm,17.9991,79.5684
+Mallikarjuna Swamy Temple - Inavolu,Hanumakonda,Rohini Super Speciality Hospital,hospital,18.0075,79.5762
+Mallikarjuna Swamy Temple - Inavolu,Hanumakonda,MGM Government Hospital,hospital,17.9812,79.6015
+Laknavaram Lake,Mulugu,State Bank of India ATM Mulugu,atm,18.1923,79.9412
+Eturnagaram Sanctuary,Mulugu,Area Hospital Eturnagaram,hospital,18.3361,80.4285
+Sri Someswara Temple - Kolanupaka,Yadadri Bhuvanagiri,TSTDC Haritha Hotel Yadadri,restaurant,17.58485,78.94558
+Sri Someswara Temple - Kolanupaka,Yadadri Bhuvanagiri,Sri Shyam Biryani Point,restaurant,17.5841,78.9449
+Sri Someswara Temple - Kolanupaka,Yadadri Bhuvanagiri,State Bank of India ATM Yadagirigutta,atm,17.5831,78.9432
+Charminar,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Charminar,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Charminar,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Charminar,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Charminar,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Charminar,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Charminar,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Charminar,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Charminar,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Charminar,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Charminar,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Chowmahalla Palace,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Chowmahalla Palace,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Chowmahalla Palace,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Chowmahalla Palace,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Chowmahalla Palace,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Chowmahalla Palace,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Chowmahalla Palace,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Chowmahalla Palace,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Chowmahalla Palace,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Chowmahalla Palace,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Chowmahalla Palace,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Falaknuma Palace,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Falaknuma Palace,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Falaknuma Palace,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Falaknuma Palace,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Falaknuma Palace,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Falaknuma Palace,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Falaknuma Palace,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Falaknuma Palace,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Falaknuma Palace,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Falaknuma Palace,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Falaknuma Palace,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Golkonda / Golconda Fort,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Golkonda / Golconda Fort,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Golkonda / Golconda Fort,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Golkonda / Golconda Fort,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Golkonda / Golconda Fort,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Golkonda / Golconda Fort,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Golkonda / Golconda Fort,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Golkonda / Golconda Fort,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Golkonda / Golconda Fort,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Golkonda / Golconda Fort,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Golkonda / Golconda Fort,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Birla Temple,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Birla Temple,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Birla Temple,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Birla Temple,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Birla Temple,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Birla Temple,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Birla Temple,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Birla Temple,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Birla Temple,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Birla Temple,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Birla Temple,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Qutub Shahi Tombs,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Qutub Shahi Tombs,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Qutub Shahi Tombs,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Qutub Shahi Tombs,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Qutub Shahi Tombs,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Qutub Shahi Tombs,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Qutub Shahi Tombs,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Qutub Shahi Tombs,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Qutub Shahi Tombs,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Qutub Shahi Tombs,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Qutub Shahi Tombs,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Buddha Statue,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Buddha Statue,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Buddha Statue,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Buddha Statue,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Buddha Statue,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Buddha Statue,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Buddha Statue,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Buddha Statue,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Buddha Statue,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Buddha Statue,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Buddha Statue,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Lumbini Park,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Lumbini Park,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Lumbini Park,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Lumbini Park,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Lumbini Park,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Lumbini Park,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Lumbini Park,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Lumbini Park,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Lumbini Park,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Lumbini Park,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Lumbini Park,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Nehru Zoological Park,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Nehru Zoological Park,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Nehru Zoological Park,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Nehru Zoological Park,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Nehru Zoological Park,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Nehru Zoological Park,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Nehru Zoological Park,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Nehru Zoological Park,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Nehru Zoological Park,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Nehru Zoological Park,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Nehru Zoological Park,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Birla Planetarium & Science Museum,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Birla Planetarium & Science Museum,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Birla Planetarium & Science Museum,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Birla Planetarium & Science Museum,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Birla Planetarium & Science Museum,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Birla Planetarium & Science Museum,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Birla Planetarium & Science Museum,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Birla Planetarium & Science Museum,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Birla Planetarium & Science Museum,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Birla Planetarium & Science Museum,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Birla Planetarium & Science Museum,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Salar Jung Museum,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Salar Jung Museum,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Salar Jung Museum,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Salar Jung Museum,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Salar Jung Museum,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Salar Jung Museum,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Salar Jung Museum,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Salar Jung Museum,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Salar Jung Museum,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Salar Jung Museum,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Salar Jung Museum,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Bhongir Fort,Yadadri Bhuvanagiri,TSTDC Haritha Hotel Yadadri,restaurant,17.58485,78.94558
+Bhongir Fort,Yadadri Bhuvanagiri,Sri Shyam Biryani Point,restaurant,17.5841,78.9449
+Bhongir Fort,Yadadri Bhuvanagiri,Hotel Sri Kanakadurga,restaurant,17.511,78.8895
+Bhongir Fort,Yadadri Bhuvanagiri,State Bank of India ATM Yadagirigutta,atm,17.5831,78.9432
+Bhongir Fort,Yadadri Bhuvanagiri,Government Area Hospital Bhongir,hospital,17.5121,78.8912
+Yadagirigutta,Yadadri Bhuvanagiri,TSTDC Haritha Hotel Yadadri,restaurant,17.58485,78.94558
+Yadagirigutta,Yadadri Bhuvanagiri,Sri Shyam Biryani Point,restaurant,17.5841,78.9449
+Yadagirigutta,Yadadri Bhuvanagiri,Hotel Sri Kanakadurga,restaurant,17.511,78.8895
+Yadagirigutta,Yadadri Bhuvanagiri,State Bank of India ATM Yadagirigutta,atm,17.5831,78.9432
+Yadagirigutta,Yadadri Bhuvanagiri,Government Area Hospital Bhongir,hospital,17.5121,78.8912
+Purana Haveli,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Purana Haveli,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Purana Haveli,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Purana Haveli,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Purana Haveli,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Purana Haveli,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Purana Haveli,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Purana Haveli,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Purana Haveli,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Purana Haveli,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Purana Haveli,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Mecca Masjid,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Mecca Masjid,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Mecca Masjid,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Mecca Masjid,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Mecca Masjid,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Mecca Masjid,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Mecca Masjid,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Mecca Masjid,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Mecca Masjid,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Mecca Masjid,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Mecca Masjid,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Paigah Tombs,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Paigah Tombs,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Paigah Tombs,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Paigah Tombs,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Paigah Tombs,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Paigah Tombs,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Paigah Tombs,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Paigah Tombs,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Paigah Tombs,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Paigah Tombs,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Paigah Tombs,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Shyam Mandir Temple / Veeranna Gutta,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Shyam Mandir Temple / Veeranna Gutta,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Shyam Mandir Temple / Veeranna Gutta,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Shyam Mandir Temple / Veeranna Gutta,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Shyam Mandir Temple / Veeranna Gutta,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Shyam Mandir Temple / Veeranna Gutta,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Shyam Mandir Temple / Veeranna Gutta,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Shyam Mandir Temple / Veeranna Gutta,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Shyam Mandir Temple / Veeranna Gutta,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Shyam Mandir Temple / Veeranna Gutta,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Shyam Mandir Temple / Veeranna Gutta,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+St. Joseph's Cathedral,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+St. Joseph's Cathedral,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+St. Joseph's Cathedral,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+St. Joseph's Cathedral,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+St. Joseph's Cathedral,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+St. Joseph's Cathedral,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+St. Joseph's Cathedral,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+St. Joseph's Cathedral,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+St. Joseph's Cathedral,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+St. Joseph's Cathedral,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+St. Joseph's Cathedral,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Toli Masjid,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Toli Masjid,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Toli Masjid,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Toli Masjid,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Toli Masjid,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Toli Masjid,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Toli Masjid,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Toli Masjid,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Toli Masjid,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Toli Masjid,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Toli Masjid,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Hussain Sagar & Necklace Road,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Hussain Sagar & Necklace Road,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Hussain Sagar & Necklace Road,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Hussain Sagar & Necklace Road,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Hussain Sagar & Necklace Road,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Hussain Sagar & Necklace Road,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Hussain Sagar & Necklace Road,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Hussain Sagar & Necklace Road,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Hussain Sagar & Necklace Road,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Hussain Sagar & Necklace Road,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Hussain Sagar & Necklace Road,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Indira Park,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Indira Park,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Indira Park,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Indira Park,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Indira Park,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Indira Park,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Indira Park,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Indira Park,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Indira Park,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Indira Park,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Indira Park,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Krishna Kanth Park,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Krishna Kanth Park,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Krishna Kanth Park,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Krishna Kanth Park,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Krishna Kanth Park,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Krishna Kanth Park,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Krishna Kanth Park,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Krishna Kanth Park,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Krishna Kanth Park,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Krishna Kanth Park,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Krishna Kanth Park,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+NTR Gardens,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+NTR Gardens,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+NTR Gardens,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+NTR Gardens,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+NTR Gardens,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+NTR Gardens,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+NTR Gardens,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+NTR Gardens,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+NTR Gardens,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+NTR Gardens,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+NTR Gardens,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Public Gardens,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Public Gardens,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Public Gardens,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Public Gardens,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Public Gardens,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Public Gardens,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Public Gardens,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Public Gardens,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Public Gardens,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Public Gardens,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Public Gardens,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Sanjeeviah Park,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Sanjeeviah Park,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Sanjeeviah Park,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Sanjeeviah Park,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Sanjeeviah Park,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Sanjeeviah Park,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Sanjeeviah Park,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Sanjeeviah Park,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Sanjeeviah Park,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Sanjeeviah Park,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Sanjeeviah Park,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+KBR National Park,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+KBR National Park,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+KBR National Park,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+KBR National Park,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+KBR National Park,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+KBR National Park,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+KBR National Park,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+KBR National Park,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+KBR National Park,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+KBR National Park,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+KBR National Park,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Telangana State Museum,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Telangana State Museum,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Telangana State Museum,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Telangana State Museum,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Telangana State Museum,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Telangana State Museum,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Telangana State Museum,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Telangana State Museum,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Telangana State Museum,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Telangana State Museum,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Telangana State Museum,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Archival Museum,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Archival Museum,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Archival Museum,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Archival Museum,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Archival Museum,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Archival Museum,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Archival Museum,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Archival Museum,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Archival Museum,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Archival Museum,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Archival Museum,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Nizam's Museum,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Nizam's Museum,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Nizam's Museum,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Nizam's Museum,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Nizam's Museum,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Nizam's Museum,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Nizam's Museum,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Nizam's Museum,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Nizam's Museum,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Nizam's Museum,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Nizam's Museum,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Assembly,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Assembly,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Assembly,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Assembly,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Assembly,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Assembly,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Assembly,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Assembly,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Assembly,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Assembly,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Assembly,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Peddamma Temple,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Peddamma Temple,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Peddamma Temple,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Peddamma Temple,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Peddamma Temple,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Peddamma Temple,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Peddamma Temple,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Peddamma Temple,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Peddamma Temple,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Peddamma Temple,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Peddamma Temple,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Hanuman statue,Bhadradri Kothagudem,"Sri Venkateswara Hotel & Dining, Bhadrachalam",restaurant,17.6689,80.8875
+Hanuman statue,Bhadradri Kothagudem,Deccan Spice Restaurant,restaurant,17.6712,80.8891
+Hanuman statue,Bhadradri Kothagudem,SBI ATM Bhadrachalam Main Road,atm,17.6675,80.8862
+Hanuman statue,Bhadradri Kothagudem,Government Area Hospital Bhadrachalam,hospital,17.6728,80.891
+Bhadrakali Lake,Hanumakonda,TSTDC Haritha Kakatiya Hotel,restaurant,18.00512,79.57421
+Bhadrakali Lake,Hanumakonda,Mourya Hotel & Dining,restaurant,17.9985,79.5692
+Bhadrakali Lake,Hanumakonda,Sri Kanya Comfort Restaurant,restaurant,18.0089,79.5781
+Bhadrakali Lake,Hanumakonda,State Bank of India ATM Subhedari,atm,18.00411,79.5731
+Bhadrakali Lake,Hanumakonda,Telangana Grameena Bank ATM,atm,17.9991,79.5684
+Bhadrakali Lake,Hanumakonda,Rohini Super Speciality Hospital,hospital,18.0075,79.5762
+Bhadrakali Lake,Hanumakonda,MGM Government Hospital,hospital,17.9812,79.6015
+Kakatiya Zoological Park,Hanumakonda,TSTDC Haritha Kakatiya Hotel,restaurant,18.00512,79.57421
+Kakatiya Zoological Park,Hanumakonda,Mourya Hotel & Dining,restaurant,17.9985,79.5692
+Kakatiya Zoological Park,Hanumakonda,Sri Kanya Comfort Restaurant,restaurant,18.0089,79.5781
+Kakatiya Zoological Park,Hanumakonda,State Bank of India ATM Subhedari,atm,18.00411,79.5731
+Kakatiya Zoological Park,Hanumakonda,Telangana Grameena Bank ATM,atm,17.9991,79.5684
+Kakatiya Zoological Park,Hanumakonda,Rohini Super Speciality Hospital,hospital,18.0075,79.5762
+Kakatiya Zoological Park,Hanumakonda,MGM Government Hospital,hospital,17.9812,79.6015
+Public Garden (Hanumakonda),Hanumakonda,TSTDC Haritha Kakatiya Hotel,restaurant,18.00512,79.57421
+Public Garden (Hanumakonda),Hanumakonda,Mourya Hotel & Dining,restaurant,17.9985,79.5692
+Public Garden (Hanumakonda),Hanumakonda,Sri Kanya Comfort Restaurant,restaurant,18.0089,79.5781
+Public Garden (Hanumakonda),Hanumakonda,State Bank of India ATM Subhedari,atm,18.00411,79.5731
+Public Garden (Hanumakonda),Hanumakonda,Telangana Grameena Bank ATM,atm,17.9991,79.5684
+Public Garden (Hanumakonda),Hanumakonda,Rohini Super Speciality Hospital,hospital,18.0075,79.5762
+Public Garden (Hanumakonda),Hanumakonda,MGM Government Hospital,hospital,17.9812,79.6015
+Shiva Parvathi Statue,Hanumakonda,TSTDC Haritha Kakatiya Hotel,restaurant,18.00512,79.57421
+Shiva Parvathi Statue,Hanumakonda,Mourya Hotel & Dining,restaurant,17.9985,79.5692
+Shiva Parvathi Statue,Hanumakonda,Sri Kanya Comfort Restaurant,restaurant,18.0089,79.5781
+Shiva Parvathi Statue,Hanumakonda,State Bank of India ATM Subhedari,atm,18.00411,79.5731
+Shiva Parvathi Statue,Hanumakonda,Telangana Grameena Bank ATM,atm,17.9991,79.5684
+Shiva Parvathi Statue,Hanumakonda,Rohini Super Speciality Hospital,hospital,18.0075,79.5762
+Shiva Parvathi Statue,Hanumakonda,MGM Government Hospital,hospital,17.9812,79.6015
+Yerragattu Gutta,Hanumakonda,TSTDC Haritha Kakatiya Hotel,restaurant,18.00512,79.57421
+Yerragattu Gutta,Hanumakonda,Mourya Hotel & Dining,restaurant,17.9985,79.5692
+Yerragattu Gutta,Hanumakonda,Sri Kanya Comfort Restaurant,restaurant,18.0089,79.5781
+Yerragattu Gutta,Hanumakonda,State Bank of India ATM Subhedari,atm,18.00411,79.5731
+Yerragattu Gutta,Hanumakonda,Telangana Grameena Bank ATM,atm,17.9991,79.5684
+Yerragattu Gutta,Hanumakonda,Rohini Super Speciality Hospital,hospital,18.0075,79.5762
+Yerragattu Gutta,Hanumakonda,MGM Government Hospital,hospital,17.9812,79.6015
+Inavolu Mallikarjuna Swamy Temple,Hanumakonda,TSTDC Haritha Kakatiya Hotel,restaurant,18.00512,79.57421
+Inavolu Mallikarjuna Swamy Temple,Hanumakonda,Mourya Hotel & Dining,restaurant,17.9985,79.5692
+Inavolu Mallikarjuna Swamy Temple,Hanumakonda,Sri Kanya Comfort Restaurant,restaurant,18.0089,79.5781
+Inavolu Mallikarjuna Swamy Temple,Hanumakonda,State Bank of India ATM Subhedari,atm,18.00411,79.5731
+Inavolu Mallikarjuna Swamy Temple,Hanumakonda,Telangana Grameena Bank ATM,atm,17.9991,79.5684
+Inavolu Mallikarjuna Swamy Temple,Hanumakonda,Rohini Super Speciality Hospital,hospital,18.0075,79.5762
+Inavolu Mallikarjuna Swamy Temple,Hanumakonda,MGM Government Hospital,hospital,17.9812,79.6015
+Annamayya Concert Bhavan,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Annamayya Concert Bhavan,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Annamayya Concert Bhavan,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Annamayya Concert Bhavan,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Annamayya Concert Bhavan,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Annamayya Concert Bhavan,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Annamayya Concert Bhavan,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Annamayya Concert Bhavan,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Annamayya Concert Bhavan,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Annapurna Studios,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Annapurna Studios,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Annapurna Studios,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Annapurna Studios,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Annapurna Studios,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Annapurna Studios,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Annapurna Studios,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Annapurna Studios,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Annapurna Studios,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Annapurna Studios,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Annapurna Studios,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Arts College (Osmania University),Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Arts College (Osmania University),Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Arts College (Osmania University),Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Arts College (Osmania University),Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Arts College (Osmania University),Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Arts College (Osmania University),Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Arts College (Osmania University),Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Arts College (Osmania University),Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Arts College (Osmania University),Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Arts College (Osmania University),Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Arts College (Osmania University),Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Banjara Lake,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Banjara Lake,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Banjara Lake,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Banjara Lake,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Banjara Lake,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Banjara Lake,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Banjara Lake,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Banjara Lake,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Banjara Lake,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Banjara Lake,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Banjara Lake,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Bapu Ghat,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Bapu Ghat,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Bapu Ghat,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Bapu Ghat,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Bapu Ghat,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Bapu Ghat,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Bapu Ghat,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Bapu Ghat,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Bapu Ghat,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Bapu Ghat,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Bapu Ghat,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Basilica of Our Lady of the Assumption,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Basilica of Our Lady of the Assumption,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Basilica of Our Lady of the Assumption,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Basilica of Our Lady of the Assumption,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Basilica of Our Lady of the Assumption,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Basilica of Our Lady of the Assumption,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Basilica of Our Lady of the Assumption,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Basilica of Our Lady of the Assumption,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Basilica of Our Lady of the Assumption,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Basilica of Our Lady of the Assumption,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Basilica of Our Lady of the Assumption,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Bhagwan Das Bagh,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Bhagwan Das Bagh,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Bhagwan Das Bagh,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Bhagwan Das Bagh,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Bhagwan Das Bagh,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Bhagwan Das Bagh,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Bhagwan Das Bagh,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Bhagwan Das Bagh,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Bhagwan Das Bagh,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Bhagwan Das Bagh,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Bhagwan Das Bagh,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Biodiversity Park,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Biodiversity Park,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Biodiversity Park,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Biodiversity Park,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Biodiversity Park,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Biodiversity Park,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Biodiversity Park,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Biodiversity Park,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Biodiversity Park,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Biodiversity Park,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Biodiversity Park,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+British Residency (Koti),Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+British Residency (Koti),Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+British Residency (Koti),Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+British Residency (Koti),Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+British Residency (Koti),Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+British Residency (Koti),Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+British Residency (Koti),Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+British Residency (Koti),Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+British Residency (Koti),Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+British Residency (Koti),Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+British Residency (Koti),Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Clock Tower (Secunderabad),Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Clock Tower (Secunderabad),Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Clock Tower (Secunderabad),Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Clock Tower (Secunderabad),Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Clock Tower (Secunderabad),Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Clock Tower (Secunderabad),Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Clock Tower (Secunderabad),Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Clock Tower (Secunderabad),Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Clock Tower (Secunderabad),Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Clock Tower (Secunderabad),Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Clock Tower (Secunderabad),Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Dabeerpura Darwaza,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Dabeerpura Darwaza,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Dabeerpura Darwaza,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Dabeerpura Darwaza,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Dabeerpura Darwaza,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Dabeerpura Darwaza,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Dabeerpura Darwaza,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Dabeerpura Darwaza,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Dabeerpura Darwaza,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Dabeerpura Darwaza,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Dabeerpura Darwaza,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Errum Manzil Palace,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Errum Manzil Palace,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Errum Manzil Palace,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Errum Manzil Palace,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Errum Manzil Palace,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Errum Manzil Palace,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Errum Manzil Palace,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Errum Manzil Palace,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Errum Manzil Palace,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Errum Manzil Palace,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Errum Manzil Palace,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Exhibition Grounds (Numaish),Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Exhibition Grounds (Numaish),Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Exhibition Grounds (Numaish),Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Exhibition Grounds (Numaish),Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Exhibition Grounds (Numaish),Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Exhibition Grounds (Numaish),Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Exhibition Grounds (Numaish),Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Exhibition Grounds (Numaish),Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Exhibition Grounds (Numaish),Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Exhibition Grounds (Numaish),Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Exhibition Grounds (Numaish),Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Fox Sagar Lake,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Fox Sagar Lake,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Fox Sagar Lake,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Fox Sagar Lake,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Fox Sagar Lake,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Fox Sagar Lake,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+High Court of Telangana,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+High Court of Telangana,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+High Court of Telangana,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+High Court of Telangana,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+High Court of Telangana,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+High Court of Telangana,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+High Court of Telangana,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+High Court of Telangana,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+High Court of Telangana,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+High Court of Telangana,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+High Court of Telangana,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Hill Fort Palace,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Hill Fort Palace,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Hill Fort Palace,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Hill Fort Palace,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Hill Fort Palace,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Hill Fort Palace,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Hill Fort Palace,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Hill Fort Palace,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Hill Fort Palace,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Hill Fort Palace,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Hill Fort Palace,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Horticulture Museum,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Horticulture Museum,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Horticulture Museum,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Horticulture Museum,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Horticulture Museum,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Horticulture Museum,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Horticulture Museum,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Horticulture Museum,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Horticulture Museum,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Horticulture Museum,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Horticulture Museum,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Jalavihar Water Park,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Jalavihar Water Park,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Jalavihar Water Park,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Jalavihar Water Park,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Jalavihar Water Park,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Jalavihar Water Park,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Jalavihar Water Park,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Jalavihar Water Park,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Jalavihar Water Park,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Jalavihar Water Park,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Jalavihar Water Park,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Kalakriti Art Gallery,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Kalakriti Art Gallery,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Kalakriti Art Gallery,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Kalakriti Art Gallery,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Kalakriti Art Gallery,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Kalakriti Art Gallery,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Kalakriti Art Gallery,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Kalakriti Art Gallery,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Kalakriti Art Gallery,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Kalakriti Art Gallery,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Kalakriti Art Gallery,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Khairunnisa Tomb,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Khairunnisa Tomb,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Khairunnisa Tomb,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Khairunnisa Tomb,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Khairunnisa Tomb,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Khairunnisa Tomb,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Khairunnisa Tomb,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Khairunnisa Tomb,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Khairunnisa Tomb,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Khairunnisa Tomb,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Khairunnisa Tomb,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Khajaguda Lake,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Khajaguda Lake,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Khajaguda Lake,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Khajaguda Lake,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Khajaguda Lake,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Khajaguda Lake,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Khajaguda Lake,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Khajaguda Lake,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Khajaguda Lake,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Khajaguda Lake,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Khajaguda Lake,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Machli Kaman,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Machli Kaman,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Machli Kaman,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Machli Kaman,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Machli Kaman,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Machli Kaman,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Machli Kaman,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Machli Kaman,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Machli Kaman,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Machli Kaman,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Machli Kaman,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Megalithic Burial Site,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Megalithic Burial Site,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Megalithic Burial Site,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Megalithic Burial Site,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Mehboob Chowk Clock Tower,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Mehboob Chowk Clock Tower,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Mehboob Chowk Clock Tower,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Mehboob Chowk Clock Tower,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Mehboob Chowk Clock Tower,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Mehboob Chowk Clock Tower,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Mehboob Chowk Clock Tower,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Mehboob Chowk Clock Tower,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Mehboob Chowk Clock Tower,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Mehboob Chowk Clock Tower,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Mehboob Chowk Clock Tower,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Mir Alam Tank,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Mir Alam Tank,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Mir Alam Tank,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Mir Alam Tank,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Mir Alam Tank,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Mir Alam Tank,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Mir Alam Tank,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Mir Alam Tank,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Mir Alam Tank,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Mir Alam Tank,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Mir Alam Tank,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Moula Ali Dargah,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Moula Ali Dargah,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Moula Ali Dargah,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Moula Ali Dargah,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Moula Ali Dargah,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Moula Ali Dargah,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Moula Ali Dargah,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Moula Ali Dargah,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Moula Ali Dargah,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Moula Ali Dargah,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Qutb Shahi Tombs,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Qutb Shahi Tombs,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Qutb Shahi Tombs,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Qutb Shahi Tombs,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Qutb Shahi Tombs,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Qutb Shahi Tombs,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Qutb Shahi Tombs,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Qutb Shahi Tombs,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Qutb Shahi Tombs,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Qutb Shahi Tombs,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Qutb Shahi Tombs,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Railway Museum,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Railway Museum,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Railway Museum,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Railway Museum,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Railway Museum,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Railway Museum,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Railway Museum,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Railway Museum,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Railway Museum,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Railway Museum,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Railway Museum,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Sanjeevaiah Park,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Sanjeevaiah Park,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Sanjeevaiah Park,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Sanjeevaiah Park,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Sanjeevaiah Park,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Sanjeevaiah Park,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Sanjeevaiah Park,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Sanjeevaiah Park,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Sanjeevaiah Park,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Sanjeevaiah Park,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Sanjeevaiah Park,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Shilpa Kala Vedika,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Shilpa Kala Vedika,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Shilpa Kala Vedika,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Shilpa Kala Vedika,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Shilpa Kala Vedika,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Shilpa Kala Vedika,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Shilpa Kala Vedika,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Shilpa Kala Vedika,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Shilpa Kala Vedika,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Shilpa Kala Vedika,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Shilpa Kala Vedika,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Spanish Mosque,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Spanish Mosque,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Spanish Mosque,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Spanish Mosque,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Spanish Mosque,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Spanish Mosque,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Spanish Mosque,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Spanish Mosque,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Spanish Mosque,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Spanish Mosque,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Spanish Mosque,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+State Art Gallery,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+State Art Gallery,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+State Art Gallery,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+State Art Gallery,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+State Art Gallery,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+State Art Gallery,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+State Art Gallery,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+State Art Gallery,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+State Art Gallery,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+State Art Gallery,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+State Art Gallery,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Sudha Cars Museum,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Sudha Cars Museum,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Sudha Cars Museum,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Sudha Cars Museum,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Sudha Cars Museum,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Sudha Cars Museum,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Sudha Cars Museum,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Sudha Cars Museum,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Sudha Cars Museum,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Sudha Cars Museum,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Sudha Cars Museum,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Taramati Baradari,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Taramati Baradari,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Taramati Baradari,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Taramati Baradari,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Taramati Baradari,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Taramati Baradari,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Taramati Baradari,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Taramati Baradari,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Taramati Baradari,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Taramati Baradari,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Taramati Baradari,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Telangana Martyrs Memorial,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Telangana Martyrs Memorial,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Telangana Martyrs Memorial,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Telangana Martyrs Memorial,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Telangana Martyrs Memorial,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Telangana Martyrs Memorial,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Telangana Martyrs Memorial,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Telangana Martyrs Memorial,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Telangana Martyrs Memorial,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Telangana Martyrs Memorial,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Telangana Martyrs Memorial,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Tribal Museum,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Tribal Museum,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Tribal Museum,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Tribal Museum,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Tribal Museum,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Tribal Museum,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Tribal Museum,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Tribal Museum,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Tribal Museum,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Tribal Museum,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Tribal Museum,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Yellamma Temple (Balkampet),Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Yellamma Temple (Balkampet),Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Yellamma Temple (Balkampet),Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Yellamma Temple (Balkampet),Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Yellamma Temple (Balkampet),Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Yellamma Temple (Balkampet),Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Yellamma Temple (Balkampet),Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Yellamma Temple (Balkampet),Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Yellamma Temple (Balkampet),Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Yellamma Temple (Balkampet),Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Yellamma Temple (Balkampet),Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Purani Haveli,Hyderabad,Nimrah Bakery & Cafe,restaurant,17.361944,78.474444
+Purani Haveli,Hyderabad,Shadab Hotel & Restaurant,restaurant,17.36615,78.47521
+Purani Haveli,Hyderabad,Bavarchi Restaurant,restaurant,17.4012,78.4981
+Purani Haveli,Hyderabad,Paradise Biryani,restaurant,17.4423,78.4878
+Purani Haveli,Hyderabad,Chutneys Restaurant,restaurant,17.4258,78.4485
+Purani Haveli,Hyderabad,SBI ATM Charminar Branch,atm,17.36118,78.47415
+Purani Haveli,Hyderabad,HDFC Bank ATM Abids,atm,17.3891,78.4759
+Purani Haveli,Hyderabad,ICICI Bank ATM Banjara Hills,atm,17.4142,78.4481
+Purani Haveli,Hyderabad,Osmania General Hospital,hospital,17.3718,78.4776
+Purani Haveli,Hyderabad,Apollo Hospital Jubilee Hills,hospital,17.4265,78.4112
+Purani Haveli,Hyderabad,NIMS Hospital Punjagutta,hospital,17.4241,78.4534
+Ramappa Lake,Mulugu,"Haritha Kakatiya Resort & Restaurant, Palampet",restaurant,18.2565,79.943
+Ramappa Lake,Mulugu,Ramappa Temple Canteen,restaurant,18.2575,79.944
+Ramappa Lake,Mulugu,State Bank of India ATM Mulugu,atm,18.1923,79.9412
+Ghanpur Cheruvu (local lake),Mulugu,"Haritha Kakatiya Resort & Restaurant, Palampet",restaurant,18.2565,79.943
+Ghanpur Cheruvu (local lake),Mulugu,Ramappa Temple Canteen,restaurant,18.2575,79.944
+Tadvai Forest,Mulugu,Area Hospital Eturnagaram,hospital,18.3361,80.4285
+Bhattisgarh Fort,Nirmal,Nirmal Area Hospital,hospital,19.0964,78.3441
+Pochampad Dam,Nirmal,Nirmal Area Hospital,hospital,19.0964,78.3441
+Pushkar Ghat,Nirmal,Nirmal Area Hospital,hospital,19.0964,78.3441
+Shyamgarh Fort,Nirmal,Nirmal Area Hospital,hospital,19.0964,78.3441
+Alisagar Deer Park,Nizamabad,Hotel Nikhil Sai International,restaurant,18.6724,78.0981
+Alisagar Deer Park,Nizamabad,Venkateswara Grand Restaurant,restaurant,18.6751,78.0932
+Alisagar Deer Park,Nizamabad,State Bank of India ATM Nizamabad,atm,18.6715,78.0964
+Alisagar Deer Park,Nizamabad,Government General Hospital Nizamabad,hospital,18.6782,78.1015
+Alisagar Deer Park,Nizamabad,Pragathi Hospital Nizamabad,hospital,18.6738,78.0945
+Mallaram Forest,Nizamabad,Hotel Nikhil Sai International,restaurant,18.6724,78.0981
+Mallaram Forest,Nizamabad,Venkateswara Grand Restaurant,restaurant,18.6751,78.0932
+Mallaram Forest,Nizamabad,State Bank of India ATM Nizamabad,atm,18.6715,78.0964
+Mallaram Forest,Nizamabad,Government General Hospital Nizamabad,hospital,18.6782,78.1015
+Mallaram Forest,Nizamabad,Pragathi Hospital Nizamabad,hospital,18.6738,78.0945
+Nizamabad Fort,Nizamabad,Hotel Nikhil Sai International,restaurant,18.6724,78.0981
+Nizamabad Fort,Nizamabad,Venkateswara Grand Restaurant,restaurant,18.6751,78.0932
+Nizamabad Fort,Nizamabad,State Bank of India ATM Nizamabad,atm,18.6715,78.0964
+Nizamabad Fort,Nizamabad,Government General Hospital Nizamabad,hospital,18.6782,78.1015
+Nizamabad Fort,Nizamabad,Pragathi Hospital Nizamabad,hospital,18.6738,78.0945
+Bugga Rameshwara Temple,Nizamabad,Hotel Nikhil Sai International,restaurant,18.6724,78.0981
+Bugga Rameshwara Temple,Nizamabad,Venkateswara Grand Restaurant,restaurant,18.6751,78.0932
+Bugga Rameshwara Temple,Nizamabad,State Bank of India ATM Nizamabad,atm,18.6715,78.0964
+Bugga Rameshwara Temple,Nizamabad,Government General Hospital Nizamabad,hospital,18.6782,78.1015
+Bugga Rameshwara Temple,Nizamabad,Pragathi Hospital Nizamabad,hospital,18.6738,78.0945
+Sarangapur Hanuman Temple,Nizamabad,Hotel Nikhil Sai International,restaurant,18.6724,78.0981
+Sarangapur Hanuman Temple,Nizamabad,Venkateswara Grand Restaurant,restaurant,18.6751,78.0932
+Sarangapur Hanuman Temple,Nizamabad,State Bank of India ATM Nizamabad,atm,18.6715,78.0964
+Sarangapur Hanuman Temple,Nizamabad,Government General Hospital Nizamabad,hospital,18.6782,78.1015
+Sarangapur Hanuman Temple,Nizamabad,Pragathi Hospital Nizamabad,hospital,18.6738,78.0945
+Dichpally Ramalayam (Khilla Ramalayam),Nizamabad,Hotel Nikhil Sai International,restaurant,18.6724,78.0981
+Dichpally Ramalayam (Khilla Ramalayam),Nizamabad,Venkateswara Grand Restaurant,restaurant,18.6751,78.0932
+Dichpally Ramalayam (Khilla Ramalayam),Nizamabad,State Bank of India ATM Nizamabad,atm,18.6715,78.0964
+Dichpally Ramalayam (Khilla Ramalayam),Nizamabad,Government General Hospital Nizamabad,hospital,18.6782,78.1015
+Dichpally Ramalayam (Khilla Ramalayam),Nizamabad,Pragathi Hospital Nizamabad,hospital,18.6738,78.0945
+Sri Neelakanteshwara Temple,Nizamabad,Hotel Nikhil Sai International,restaurant,18.6724,78.0981
+Sri Neelakanteshwara Temple,Nizamabad,Venkateswara Grand Restaurant,restaurant,18.6751,78.0932
+Sri Neelakanteshwara Temple,Nizamabad,State Bank of India ATM Nizamabad,atm,18.6715,78.0964
+Sri Neelakanteshwara Temple,Nizamabad,Government General Hospital Nizamabad,hospital,18.6782,78.1015
+Sri Neelakanteshwara Temple,Nizamabad,Pragathi Hospital Nizamabad,hospital,18.6738,78.0945
+Jankampet Lakshmi Narasimha Swamy Temple,Nizamabad,Hotel Nikhil Sai International,restaurant,18.6724,78.0981
+Jankampet Lakshmi Narasimha Swamy Temple,Nizamabad,Venkateswara Grand Restaurant,restaurant,18.6751,78.0932
+Jankampet Lakshmi Narasimha Swamy Temple,Nizamabad,State Bank of India ATM Nizamabad,atm,18.6715,78.0964
+Jankampet Lakshmi Narasimha Swamy Temple,Nizamabad,Government General Hospital Nizamabad,hospital,18.6782,78.1015
+Jankampet Lakshmi Narasimha Swamy Temple,Nizamabad,Pragathi Hospital Nizamabad,hospital,18.6738,78.0945
